@@ -1,0 +1,240 @@
+{
+  "shipModules": [
+    {
+      "id": "mod_thruster_ion",
+      "slot": "thruster",
+      "name": "Magneto-Ion Nozzle Mk II",
+      "role": "High-Isp Burn · +18% Thrust",
+      "massTons": 2.4,
+      "powerDrawKw": 14,
+      "heatGenKw": 12,
+      "costAlloy": 25,
+      "costChips": 2,
+      "statBonus": { "thrustMult": 1.18, "deltaVBonus": 420 }
+    },
+    {
+      "id": "mod_solar_sail",
+      "slot": "wing",
+      "name": "Deployable Gold-Mylar Sail",
+      "role": "Passive Charge · +22 kW Power",
+      "massTons": 1.1,
+      "powerDrawKw": -22,
+      "heatGenKw": 2,
+      "costAlloy": 18,
+      "costChips": 1,
+      "statBonus": { "powerGenBonus": 22 }
+    },
+    {
+      "id": "mod_radar_dome",
+      "slot": "sensor",
+      "name": "Phased-Array Radar Dome",
+      "role": "Deep Ping · +45% Scan Range",
+      "massTons": 0.9,
+      "powerDrawKw": 6,
+      "heatGenKw": 3,
+      "costAlloy": 14,
+      "costChips": 2,
+      "statBonus": { "pingRangeMult": 1.45 }
+    },
+    {
+      "id": "mod_mining_arm",
+      "slot": "utility",
+      "name": "Dual-Arc Plasma Cutter",
+      "role": "Rapid Salvage · +50% Yield",
+      "massTons": 1.6,
+      "powerDrawKw": 10,
+      "heatGenKw": 8,
+      "costAlloy": 22,
+      "costChips": 2,
+      "statBonus": { "miningYieldMult": 1.5 }
+    },
+    {
+      "id": "mod_cargo_pod",
+      "slot": "hull",
+      "name": "Cryo-Baffle Cargo Pod",
+      "role": "Armor & Hold · +35 Hull HP",
+      "massTons": 3.0,
+      "powerDrawKw": 2,
+      "heatGenKw": -4,
+      "costAlloy": 28,
+      "costChips": 1,
+      "statBonus": { "hullBonus": 35 }
+    }
+  ],
+  "shipBlueprint": {
+    "id": "bp_ssv09_cinder",
+    "vesselName": "SSV-09 Cinder",
+    "class": "Void Cartographer Mk-IV",
+    "dryMassTons": 25.2,
+    "fuelMassTons": 23.0,
+    "ispSeconds": 380,
+    "centerOfMassOffset": [0.0, 0.0, -0.35],
+    "liveryHex": "#E4E6E8",
+    "accentHex": "#00D2FF",
+    "hardpoints": [
+      { "slot": "thruster", "pos": [0, 0, 2.2], "moduleId": null },
+      { "slot": "wing", "pos": [1.8, 0, 0.2], "moduleId": null },
+      { "slot": "sensor", "pos": [0, 1.0, -0.6], "moduleId": null },
+      { "slot": "utility", "pos": [-1.4, -0.4, -1.6], "moduleId": null },
+      { "slot": "hull", "pos": [0, -0.6, 0.8], "moduleId": null }
+    ]
+  },
+  "characterAugments": [
+    {
+      "id": "aug_pilot_rcs",
+      "tree": "Pilot/EVA",
+      "name": "Vectored RCS Reflexes",
+      "role": "Boost & Turn Agility +20%",
+      "costRelics": 0,
+      "costAlloy": 15,
+      "costChips": 1
+    },
+    {
+      "id": "aug_pilot_gtol",
+      "tree": "Pilot/EVA",
+      "name": "High-G Neural Sync",
+      "role": "Boost Fuel Efficiency +25%",
+      "costRelics": 1,
+      "costAlloy": 25,
+      "costChips": 2
+    },
+    {
+      "id": "aug_eng_yield",
+      "tree": "Engineering/Fabrication",
+      "name": "Thermal Seam Analyzer",
+      "role": "Cutter Salvage Speed +35%",
+      "costRelics": 0,
+      "costAlloy": 15,
+      "costChips": 1
+    },
+    {
+      "id": "aug_eng_coolant",
+      "tree": "Engineering/Fabrication",
+      "name": "Closed-Loop Cryo Jacket",
+      "role": "Solar Flare Heat -30%",
+      "costRelics": 1,
+      "costAlloy": 30,
+      "costChips": 2
+    },
+    {
+      "id": "aug_xeno_decode",
+      "tree": "Xenology/Science",
+      "name": "Resonance Lens Array",
+      "role": "Vault Tether Stability +40%",
+      "costRelics": 0,
+      "costAlloy": 16,
+      "costChips": 2
+    },
+    {
+      "id": "aug_xeno_dome",
+      "tree": "Xenology/Science",
+      "name": "Symbiotic Bio-Catalyst",
+      "role": "Township O2 & Morale +25%",
+      "costRelics": 1,
+      "costAlloy": 24,
+      "costChips": 3
+    }
+  ],
+  "townshipModules": [
+    {
+      "id": "tm_habitat",
+      "name": "Pressurized Habitat Ring",
+      "role": "Housing · +12 Pop, +10 Morale",
+      "powerDeltaKw": -12,
+      "o2Delta": 4,
+      "alloyRate": 0,
+      "costAlloy": 30,
+      "costChips": 2
+    },
+    {
+      "id": "tm_hydroponics",
+      "name": "Hydroponics Bio-Dome",
+      "role": "Life Support · +18 O2, +14 Morale",
+      "powerDeltaKw": -10,
+      "o2Delta": 18,
+      "alloyRate": 0,
+      "costAlloy": 24,
+      "costChips": 2
+    },
+    {
+      "id": "tm_refinery",
+      "name": "Automated Ore Refinery",
+      "role": "Industry · +4 Alloy / min",
+      "powerDeltaKw": -18,
+      "o2Delta": -4,
+      "alloyRate": 4,
+      "costAlloy": 36,
+      "costChips": 3
+    },
+    {
+      "id": "tm_solar_relay",
+      "name": "Fission-Solar Relay Tower",
+      "role": "Power Grid · +40 kW Surplus",
+      "powerDeltaKw": 40,
+      "o2Delta": 0,
+      "alloyRate": 0,
+      "costAlloy": 22,
+      "costChips": 2
+    },
+    {
+      "id": "tm_turret",
+      "name": "Micrometeoroid Point-Defense",
+      "role": "Shielding · Flare & Storm Safety",
+      "powerDeltaKw": -8,
+      "o2Delta": 0,
+      "alloyRate": 0,
+      "costAlloy": 28,
+      "costChips": 3
+    }
+  ],
+  "marketItems": [
+    { "id": "mkt_alloy", "name": "Graded Titanium Alloy", "unit": "t", "basePrice": 40, "supply": 120, "demand": 140 },
+    { "id": "mkt_chips", "name": "Salvaged Microchips", "unit": "u", "basePrice": 115, "supply": 42, "demand": 68 },
+    { "id": "mkt_helium3", "name": "He-3 Fusion Fuel", "unit": "kg", "basePrice": 65, "supply": 80, "demand": 110 },
+    { "id": "mkt_bio", "name": "Hydro-Ration Packs", "unit": "crate", "basePrice": 32, "supply": 95, "demand": 88 },
+    { "id": "mkt_isotopes", "name": "Medical Isotopes", "unit": "vial", "basePrice": 160, "supply": 26, "demand": 54 }
+  ],
+  "emergentArcs": [
+    {
+      "id": "arc_silent_relay",
+      "title": "The Silent Relay",
+      "cluster": "KEPLER'S WAKE",
+      "trigger": "Outer-rim relay output dropped below 40% during eclipse drift.",
+      "clue": "Trace dead beacon chains around K-47 Aegis and salvage microchips to restore sync."
+    },
+    {
+      "id": "arc_ghost_convoy",
+      "title": "Ghost Convoy",
+      "cluster": "DRIFTWARD REACH",
+      "trigger": "Decaying orbit detected on derelict colony barge CV-14.",
+      "clue": "Intercept the floating wreckage field, cut loose damaged plates, and recover flight logs."
+    },
+    {
+      "id": "arc_thermal_anomaly",
+      "title": "Thermal Anomaly",
+      "cluster": "CINDER BELT",
+      "trigger": "Star entering peak Class-M coronal flare cycle.",
+      "clue": "Retract ship radiators or shelter inside planetary eclipse shadows during flare warnings."
+    },
+    {
+      "id": "arc_lagrange_vault",
+      "title": "The Lagrange Vault",
+      "cluster": "NULLSPACE ARCH",
+      "trigger": "Gravitational resonance ping originating at the stable L2 socket ring.",
+      "clue": "Tether the 3 floating ballast cores with [G] and slot them into the Precursor Vault."
+    },
+    {
+      "id": "arc_frontier_equilibrium",
+      "title": "Frontier Equilibrium",
+      "cluster": "APHELION RIM",
+      "trigger": "Settlement population morale tied to local power & hydroponic surplus.",
+      "clue": "Construct township modules and recruit crew specialists to eliminate bottlenecks."
+    }
+  ],
+  "crewSpecialists": [
+    { "id": "crew_kora", "name": "Kora Venn", "role": "Mechanic", "effect": "+15% Hull Repair & Alloy Yield", "hireCredits": 180 },
+    { "id": "crew_soren", "name": "Soren Hale", "role": "Botanist", "effect": "+12 O2 Surplus & +8 Morale", "hireCredits": 210 },
+    { "id": "crew_tala", "name": "Tala Okafor", "role": "Navigator", "effect": "-12% Delta-V Burn Cost", "hireCredits": 240 },
+    { "id": "crew_dev", "name": "Dev Patel", "role": "Medic", "effect": "+20% Suit O2 Retention", "hireCredits": 195 }
+  ]
+}

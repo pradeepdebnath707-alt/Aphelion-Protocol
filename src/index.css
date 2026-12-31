@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-matte-gunmetal: #1A1F26;
+  --color-ceramic-white: #E4E6E8;
+  --color-orbital-cyan: #00D2FF;
+  --color-thermal-amber: #FF9F1C;
+  --color-hazard-crimson: #E63946;
+  --color-solar-gold: #F4C95D;
+  --color-surface-lowest: #090F15;
+  --color-surface-low: #171C23;
+  --color-surface-base: #0F141A;
+  --color-surface-container: #1B2027;
+  --color-surface-high: #252A32;
+  --color-outline-base: #3C494E;
+  --color-text-primary: #DEE2EC;
+  --color-text-muted: #BBC9CF;
+  --color-text-dim: #859399;
+
+  --font-display: "Red Hat Text", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #090F15;
+  font-family: var(--font-body);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crisp custom scrollbars for internal drawers */
+.ap-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.ap-scroll::-webkit-scrollbar-track {
+  background: #0F141A;
+}
+.ap-scroll::-webkit-scrollbar-thumb {
+  background: #3C494E;
+  border-radius: 3px;
+}
+.ap-scroll::-webkit-scrollbar-thumb:hover {
+  background: #00D2FF;
+}
+
+/* Subtle range input styling */
+input[type="range"].ap-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: #252A32;
+  height: 4px;
+  border-radius: 2px;
+  outline: none;
+}
+input[type="range"].ap-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  background: #00D2FF;
+  border: 1px solid #003543;
+  cursor: pointer;
+}

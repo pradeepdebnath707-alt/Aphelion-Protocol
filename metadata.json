@@ -1,0 +1,6 @@
+{
+  "name": "Aphelion Protocol",
+  "description": "100% offline-first 3D open-world space exploration, orbital engineering, salvage, survival, and colony-management game built with TypeScript, GLSL, WebAssembly, Python, C, JSON, HTML, and CSS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
